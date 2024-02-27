@@ -1,6 +1,8 @@
 ### `Scenario`
-* There is a text displayed on the screen
-* We need to check if the displayed text is `Hello World!`
+* The screen contains the edit text and a button
+* User needs to enter some random text and then user clicks the button 
+* On click of button in the on click action we update the test to a new value 
+* We need to test that the updated values match the required value
 
 ### `Screen`
 

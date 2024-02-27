@@ -1,3 +1,7 @@
+### `Scenario`
+* There is a text displayed on the screen
+* We need to check if the displayed text is `Hello World!`
+
 ### `Screen`
 
 <div align="center">

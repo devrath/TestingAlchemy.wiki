@@ -17,6 +17,6 @@
 * Supported for all Android versions.
 * Easier to set up.
 * Supports `Jacoco` to measure code coverage.
-* Extensive testing is possible as it covers many UI actions and gestures(Toast messages, camera activity, etc.)
+* Extensive testing is possible as it covers many UI actions and gestures(`Toast` messages, `camera activity`, etc.)
 
 

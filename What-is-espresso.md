@@ -20,4 +20,4 @@
 * Extensive testing is possible as it covers many UI actions and gestures(`Toast` messages, `camera activity`, etc.)
 
 ## `DisAdvantages of using Espresso`
-* It takes lot of time time to runt he project.
+* It takes a lot of time time to run the project.

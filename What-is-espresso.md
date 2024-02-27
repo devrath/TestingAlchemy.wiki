@@ -5,6 +5,9 @@
 * It also ensures all the tests are run before the background activity is completed.
 
 ## `Espresso has 3 basic components`
+
+**`FIND-SOMETHING`** ----> **`DO-SOMETHING`** ----> **`CHECK-SOMETHING`**
+
 * `ViewMatchers` -> Finding a view in the current view hierarchy.
 * `ViewActions` -> Performing the actions on the view. 
 * `ViewAssertions` -> Check something by asserting a value.

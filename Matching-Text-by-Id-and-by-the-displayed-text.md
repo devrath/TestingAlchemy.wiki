@@ -14,6 +14,7 @@
 @RunWith(AndroidJUnit4::class)
 @LargeTest
 class MainActivityTest {
+
     // SUT
     @get:Rule
     val activityRule = ActivityScenarioRule(MainActivity::class.java)
@@ -39,6 +40,19 @@ class MainActivityTest {
         // ACT AND ASSERT
         onView(withText(textToBeMatched)).check(matches(isDisplayed()))
     }
+
+    /**
+     * Matching by tag
+     */
+    @Test
+    fun testMatchByTag() {
+        // ARRANGE
+        val tagToBeFound = "demoTextTag"
+        val textToBeMatched = "Hello World!"
+        // ACT AND ASSERT
+        onView(withTagValue(`is`(tagToBeFound))).check(matches(withText(textToBeMatched)))
+    }
+
 
 }
 ```
@@ -69,6 +83,7 @@ class MainActivity : AppCompatActivity() {
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Hello World!"
+        android:tag="demoTextTag"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"

@@ -3,6 +3,7 @@
 * It is used for creating mock objects of real objects.
 * We can mock the objects and modify the properties.
 * In the mock object, We can Stub the methods and verify the interactions.
+* It supports all the features of kotlin.
 
 ## `Problems with Mockito that enables us to prefer MockK`
 * Mockito cannot `mock` or `spy` final classes 

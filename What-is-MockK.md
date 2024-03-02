@@ -1,3 +1,8 @@
+## `Mocking Means`
+* When we are testing a class, There are dependencies present that are needed for the functioning of the class.
+* So when we are testing that class, we can make it such that the dependencies return a stubbed result as we expect for that test case.
+* So when we are writing the test case, actually we will be testing the SUT(system under test) rather than the dependencies itself.
+
 ## `About MockK`
 * MockK is a mocking framework used in kotlin for writing unit tests.
 * It is used for creating mock objects of real objects.

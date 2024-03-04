@@ -8,5 +8,10 @@
 * **Assertions**: Check if the nodes contain certain properties.
 * **Actions**: Now act on the selected nodes such as `click action`, and `gestures`.
 
+## `Ways to identify the view/composable`
+* OnNodeWithText
+* OnNodeWithTag
+* OnNodeWithContentDescription
+
 
  

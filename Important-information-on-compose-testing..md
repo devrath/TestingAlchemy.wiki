@@ -9,9 +9,9 @@
 * **Actions**: Now act on the selected nodes such as `click action`, and `gestures`.
 
 ## `Ways to identify the view/composable`
-* OnNodeWithText
-* OnNodeWithTag
-* OnNodeWithContentDescription
+* `OnNodeWithText`
+* `OnNodeWithTag`
+* `OnNodeWithContentDescription`
 
 
  

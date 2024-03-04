@@ -1,9 +1,5 @@
 ## `About UI-Automator`
 * We use the tool to find the UI elements even if the `view` is not visible in the foreground.
-* We can use for functionalities such as
-  * Clicking the device back button
-  * Opening the settings menu 
-
 
 ## `Key features of UI Automator include`
 
@@ -18,3 +14,17 @@
 5. **Test Case Development:** Test cases for UI Automator are typically written in Java, and the framework provides APIs for creating and executing test scripts.
 
 6. **Integration with Testing Tools:** UI Automator can be integrated with testing tools like JUnit to structure and execute test cases systematically.
+
+7. Clicking the device back button.
+
+8. Initiating the device rotation.
+
+9. Pressing the volume up and down.
+
+10. Clicking the device menu button.
+
+11. Clicking the device home button.
+
+12. Open the notification shade.
+
+13. Take a screenshot of the current window.

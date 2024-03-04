@@ -1,4 +1,4 @@
-**Code**
+## **Code**
 ```kotlin
 @Composable
 fun DisplayButtonDemo() {
@@ -10,7 +10,7 @@ fun DisplayButtonDemo() {
 }
 ```
 
-**TestClass**
+## **TestClass**
 ```kotlin
 class DisplayButtonDemoKtTest {
 

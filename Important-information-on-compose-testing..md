@@ -13,5 +13,18 @@
 * `OnNodeWithTag`
 * `OnNodeWithContentDescription`
 
+## `Performing actions`
+* `performClick()`
+* `performSemanticsAction(key)`
+* `performKeyPress(keyEvent)`
+* `performGesture { swipeLeft() }`
 
+## `Waiting Until`
+```kotlin
+* composeTestRule.waitUntil(timeoutMs) { condition }
+* composeTestRule.waitUntilAtLeastOneExists(matcher, timeoutMs)
+* composeTestRule.waitUntilDoesNotExist(matcher, timeoutMs)
+* composeTestRule.waitUntilExactlyOneExists(matcher, timeoutMs)
+* composeTestRule.waitUntilNodeCount(matcher, count, timeoutMs)
+```
  

@@ -15,16 +15,16 @@
 
 6. **Integration with Testing Tools:** UI Automator can be integrated with testing tools like JUnit to structure and execute test cases systematically.
 
-7. Clicking the device back button.
+7. **Clicking the device back button.**
 
-8. Initiating the device rotation.
+8. **Initiating the device rotation.**
 
-9. Pressing the volume up and down.
+9. **Pressing the volume up and down.**
 
-10. Clicking the device menu button.
+10. **Clicking the device menu button.**
 
-11. Clicking the device home button.
+11. **Clicking the device home button.**
 
-12. Open the notification shade.
+12. **Open the notification shade.**
 
-13. Take a screenshot of the current window.
+13. **Take a screenshot of the current window.**

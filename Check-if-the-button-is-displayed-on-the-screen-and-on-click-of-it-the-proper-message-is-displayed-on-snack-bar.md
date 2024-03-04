@@ -1,4 +1,4 @@
-**Code**
+## **Code**
 ```kotlin
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @Composable
@@ -41,7 +41,7 @@ fun DemoSnackBar() {
 }
 ```
 
-**Test Class**
+## **Test Class**
 ```kotlin
 class SnackbarDemoTest {
 

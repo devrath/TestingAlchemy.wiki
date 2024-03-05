@@ -1,3 +1,4 @@
+```kotlin
 @RunWith(AndroidJUnit4::class)
 class LaunchActivityTest {
 
@@ -20,3 +21,4 @@ class LaunchActivityTest {
     }
 
 }
+```
